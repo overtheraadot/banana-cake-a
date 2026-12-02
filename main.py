@@ -13,7 +13,7 @@ import os
 RECIPE = """Golden Banana Pound Cake
 Cream 1 lb (454 g) butter with 1 lb (454 g) dark brown sugar 5 min until pale and fluffy. Beat in 9 large eggs (1 lb/454 g) one at a time, then 2 tsp vanilla. Mash 4 very ripe bananas (1 lb/454 g peeled) with a fork, leaving lumps; fold in. Sift in 1 lb (454 g) plain flour with 1 tsp baking soda, 1 tsp baking powder and 1 tsp salt; stir just until the streaks vanish. Top with halved bananas, cut side up. Scrape into a greased 10-inch tube pan; bake at 175°C (350°F) 65-75 min until a skewer comes out clean and the top springs back. Cool 15 min, turn out. Golden crust, tender crumb, banana in every bite.
 Variations: fold in 150 g dark-chocolate chunks and toasted walnuts; swirl cream cheese through the middle before baking.
-Tips: 1) Stop the moment the flour disappears - overmixing makes a tough, dry crumb. 2) Creaming a full 5 min traps the air that lifts the cake evenly. 3) Use bananas black all over - underripe ones stay bland, however much sugar you add."""
+Tips: 1) Stop the moment the flour disappears - overmixing makes a tough, dry crumb. 2) Creaming a full 5 min traps the air that lifts the cake evenly. 3) Use bananas black all over - the darker the skin, the deeper the banana flavour."""
 
 REQUIRED_BITS = (
     "1 lb (454 g) butter",
